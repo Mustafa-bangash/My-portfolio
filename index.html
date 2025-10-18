@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>login details</h1>
+    <form >
+        <label >Enter your name</label>    
+       <input id="name" type="text" placeholder="name">
+       <label >Enter your password</label>
+       <input id="password" type="password" placeholder="password">
+       <button id ="sub" type="submit">login</button>
+    </form>
+    <script>
+      let uname = document.getElementById("name").value;
+      let upass = document.getElementById("password").value;
+      let submits = document.getElementById("sub")
+       submits.addEventListener("click",()=>{
+           if(uname == "mustafa" && upass == "123" ){
+            alert('login succesful')
+           }
+           else{
+            alert('invalid login')
+           }
+       })
+    </script>
+</body>
+</html>
