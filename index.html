@@ -1,31 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Mustafa Khan | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-     <h1>login details</h1>
-    <form >
-        <label >Enter your name</label>    
-       <input id="name" type="text" placeholder="name">
-       <label >Enter your password</label>
-       <input id="password" type="password" placeholder="password">
-       <button id ="sub" type="submit">login</button>
-    </form>
-    <script>
-      let uname = document.getElementById("name").value;
-      let upass = document.getElementById("password").value;
-      let submits = document.getElementById("sub")
-       submits.addEventListener("click",()=>{
-           if(uname == "mustafa" && upass == "123" ){
-            alert('login succesful')
-           }
-           else{
-            alert('invalid login')
-           }
-       })
-    </script>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Mustafa<span>.</span></h1>
+      <ul class="nav-links">
+        <li><a href="#home" data-target="home">Home</a></li>
+        <li><a href="#about" data-target="about">About</a></li>
+        <li><a href="#skills" data-target="skills">Skills</a></li>
+        <li><a href="#contact" data-target="contact">Contact</a></li>
+      </ul>
+      <button id="showAllBtn" class="btn small">Show All</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content">
+        <h2>Hello, I'm</h2>
+        <h1 class="name">Muhammad Mustafa Khan</h1>
+        <p class="tagline">MERN Stack Developer | UI/UX Designer | Graphic Designer | Social Media Marketer</p>
+        <a href="https://github.com/Mustafa-bangash?tab=repositories" target="_blank" class="btn">View My GitHub</a>
+      </div>
+      <div class="scroll-down" id="scrollDown">↓</div>
+    </section>
+
+    <section id="about" class="about section hidden">
+      <h2>About Me</h2>
+      <p>I’m a passionate Software Engineering student currently in my 5th semester. I love building full-stack web applications using the MERN stack, designing beautiful user interfaces, and helping brands grow through creative design and digital marketing.</p>
+    </section>
+
+    <section id="skills" class="skills section hidden">
+      <h2>My Skills</h2>
+      <div class="skills-container">
+        <div class="skill-card">
+          <h3>MERN Stack Development</h3>
+          <p>MongoDB, Express, React, Node.js</p>
+        </div>
+        <div class="skill-card">
+          <h3>UI/UX Design</h3>
+          <p>Figma, Adobe XD, Prototyping, Wireframing</p>
+        </div>
+        <div class="skill-card">
+          <h3>Graphic Design</h3>
+          <p>Adobe Photoshop, Illustrator, Canva</p>
+        </div>
+        <div class="skill-card">
+          <h3>Social Media Marketing</h3>
+          <p>Content Strategy, Branding, SEO, Engagement</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section hidden">
+      <h2>Contact Me</h2>
+      <p>If you’d like to collaborate or just say hi, feel free to reach out!</p>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mustafabangash456@gmail.com" target="_blank" class="btn">Send Email</a>
+    </section>
+  </main>
+
+  <footer id="siteFooter">
+    <p>© 2025 Muhammad Mustafa Khan. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
